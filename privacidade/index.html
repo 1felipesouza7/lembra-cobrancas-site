@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Lembra Cobranças e Clientes</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #667085;
+      --primary: #2457d6;
+      --success: #1d9a6c;
+      --success-soft: #e8f7f0;
+      --border: #e4e7ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .eyebrow {
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--success-soft);
+      color: var(--success);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--text);
+    }
+    p, li {
+      font-size: 15px;
+      color: #344054;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background: #f2f4f7;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <div class="eyebrow">Lembra Cobranças e Clientes</div>
+      <h1>Política de Privacidade</h1>
+      <p class="meta">Última atualização: Dezembro de 2026 · Pacote Android: <code>com.app.lembracobrancas</code></p>
+      <div class="badge">100% offline · Sem anúncios · Sem coleta de dados</div>
+
+      <p>
+        O aplicativo <strong>Lembra Cobranças e Clientes</strong> foi desenvolvido para funcionar de forma
+        <strong>100% local (offline)</strong> no seu dispositivo. Nós respeitamos a sua privacidade e não
+        coletamos, vendemos nem compartilhamos seus dados financeiros ou os dados dos seus clientes com servidores externos.
+      </p>
+
+      <h2>1. Dados armazenados no seu dispositivo</h2>
+      <p>
+        Todas as informações cadastradas — incluindo nomes de clientes, telefones, produtos, valores, vencimentos,
+        recebimentos, despesas, chave PIX e modelos de mensagem — são armazenadas exclusivamente no banco de dados
+        local (SQLite) do seu aparelho.
+      </p>
+      <ul>
+        <li>O aplicativo não exige criação de conta nem login em nuvem.</li>
+        <li>O aplicativo não exibe anúncios e não utiliza SDKs de rastreamento ou telemetria.</li>
+      </ul>
+
+      <h2>2. Segurança e backups</h2>
+      <ul>
+        <li>Os dados podem ser protegidos por biometria ou bloqueio do dispositivo, ocultando valores quando o app vai para segundo plano.</li>
+        <li>O aplicativo oferece criptografia local vinculada ao armazenamento seguro do sistema operacional.</li>
+        <li>Você pode gerar backups manuais em JSON ou protegidos por senha (<code>.lcbackup</code> / formato <code>LCB1</code>). As senhas de backup não são armazenadas pelo aplicativo.</li>
+        <li>No Android, há suporte opcional a <strong>Backup na conta Google escolhida pelo usuário</strong> (armazenado exclusivamente na pasta privada <code>appDataFolder</code> do Google Drive da própria conta selecionada, escopo <code>drive.appdata</code>, sem acesso a outros arquivos do Drive) e ao <strong>Android Auto Backup</strong> nativo do sistema — podendo ser desconectado a qualquer momento em <em>Preferências → Backups</em>.</li>
+      </ul>
+
+      <h2>3. Permissões utilizadas</h2>
+      <ul>
+        <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> usadas apenas para lembretes locais de vencimento de cobranças e despesas configurados por você.</li>
+        <li><strong>Biometria (<code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code>):</strong> usada opcionalmente para desbloqueio do app e confirmação da rotação da chave local.</li>
+        <li><strong>Arquivos escolhidos pelo usuário:</strong> acessados somente quando você escolhe salvar ou restaurar um backup, exportar relatórios (CSV/PDF) ou anexar comprovantes de despesas.</li>
+      </ul>
+
+      <h2>4. Integração com WhatsApp</h2>
+      <p>
+        Ao tocar em <strong>Cobrar</strong> ou <strong>WhatsApp</strong>, o aplicativo apenas abre o WhatsApp instalado
+        no seu dispositivo com a mensagem pré-preenchida para sua revisão e envio manual. Nenhuma mensagem é enviada
+        automaticamente em segundo plano.
+      </p>
+
+      <h2>5. Assinatura Lembra Pro (Google Play)</h2>
+      <p>
+        O aplicativo pode ser usado gratuitamente com até 3 clientes ativos. A assinatura opcional
+        <strong>Lembra Pro Anual (R$ 19,99/ano)</strong> é processada exclusivamente pelo sistema oficial
+        <strong>Google Play Billing</strong>, com renovação anual automática salvo cancelamento pelo usuário nas
+        configurações de Assinaturas da Google Play. O aplicativo não armazena nem tem acesso aos dados do seu cartão
+        ou meio de pagamento.
+      </p>
+
+      <h2>6. Exclusão de dados</h2>
+      <p>
+        Como todos os dados ficam somente no seu dispositivo, você pode excluir registros individualmente dentro do
+        aplicativo ou apagar todos os dados definitivamente desinstalando o aplicativo ou limpando o armazenamento
+        nas configurações do Android.
+      </p>
+
+      <h2>6. Contato e suporte</h2>
+      <p>
+        Em caso de dúvidas sobre esta Política de Privacidade ou sobre o funcionamento do aplicativo, utilize o canal
+        de contato informado na ficha oficial do aplicativo na Google Play Store.
+      </p>
+    </article>
+    <footer>Lembra Cobranças e Clientes — Aplicativo financeiro local</footer>
+  </main>
+</body>
+</html>
